@@ -1,0 +1,318 @@
+
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Apex Legends × Godzilla</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #080f19;
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            background: #101c29;
+            padding: 20px;
+            border-bottom: 2px solid #00bfff;
+        }
+
+        header h2 {
+            color: white;
+        }
+
+        .red {
+            color: #ef4444;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ef5350;
+        }
+
+        /* Hlavný obrázok */
+
+        .hero img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            color: #b4c9d8;
+            font-size: 18px;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 35px 20px;
+        }
+
+        h2 {
+            color: white;
+        }
+
+        .about-title {
+            color: #ef5350;
+        }
+
+        .gold {
+            color: #e8bd70;
+        }
+
+        /* Trvanie udalosti */
+
+        .dates {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .date {
+            background: #152638;
+            padding: 20px 40px;
+            border: 1px solid #00bfff;
+            border-radius: 8px;
+        }
+
+        .date p {
+            color: #e8bd70;
+            font-weight: bold;
+        }
+
+        /* Výhody udalosti */
+
+        ul {
+            text-align: left;
+            max-width: 500px;
+            margin: auto;
+            padding: 0;
+            list-style: none;
+            line-height: 2.2;
+        }
+
+        ul li::before {
+            content: "✓";
+            color: #e8bd70;
+            font-weight: bold;
+            margin-right: 12px;
+        }
+
+        /* Galéria */
+
+        .gallery {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .gallery img {
+            width: 30%;
+            min-width: 220px;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Tlačidlo */
+
+        .button {
+            display: inline-block;
+            background: #b72c32;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #ef5350;
+        }
+
+        /* Pätička */
+
+        footer {
+            background: #101c29;
+            padding: 20px;
+            color: #aaa;
+        }
+
+        /* Mobilná verzia */
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            nav a {
+                margin: 8px;
+            }
+
+            .gallery img {
+                width: 100%;
+            }
+
+            .date {
+                width: 100%;
+            }
+
+            ul {
+                padding: 0 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Hlavička -->
+
+<header>
+    <h2>
+        APEX LEGENDS
+        <span class="red">× GODZILLA</span>
+    </h2>
+
+    <nav>
+        <a href="#domov">Domov</a>
+        <a href="#event">Udalosť</a>
+        <a href="#galeria">Galéria</a>
+    </nav>
+</header>
+
+<!-- Hlavný obrázok -->
+
+<div class="hero" id="domov">
+
+    <img src="godzilla-banner.jpg"
+         alt="Apex Legends Godzilla Event">
+
+    <h1>GODZILLA EVENT</h1>
+
+    <p>Prebuď titana a ovládni bojisko.</p>
+
+</div>
+
+<!-- Informácie o udalosti -->
+
+<section id="event">
+
+    <h2 class="about-title">O udalosti</h2>
+
+    <p>
+        Apex Legends prináša špeciálnu spoluprácu
+        s Godzillou. Hráči môžu objavovať tematické
+        skiny, nové odmeny a unikátne herné zážitky.
+    </p>
+
+    <h2>Trvanie udalosti</h2>
+
+    <div class="dates">
+
+        <div class="date">
+            <h3>Začiatok udalosti</h3>
+            <p>10. november 2026</p>
+        </div>
+
+        <div class="date">
+            <h3>Koniec udalosti</h3>
+            <p>1. december 2026</p>
+        </div>
+
+    </div>
+
+    <h2 class="gold">Výhody udalosti</h2>
+
+    <ul>
+        <li>Nové tematické skiny pre legendy</li>
+        <li>Špeciálne zbrane a kozmetické predmety</li>
+        <li>Exkluzívne odmeny a Event Pass</li>
+        <li>Nové herné zážitky na mape Storm Point</li>
+        <li>Spolupráca so svetom Godzilla</li>
+        <li>Možnosť získať bezplatné odmeny</li>
+    </ul>
+
+</section>
+
+<!-- Galéria obrázkov -->
+
+<section id="galeria">
+
+    <h2>Galéria udalosti</h2>
+
+    <div class="gallery">
+
+        <img src="storm-point.jpg"
+             alt="Godzilla na Storm Point">
+
+        <img src="skins.jpg"
+             alt="Nové tematické skiny">
+
+        <img src="devotion.jpg"
+             alt="Špeciálna zbraň Devotion">
+
+    </div>
+
+</section>
+
+<!-- Odkaz na oficiálnu stránku -->
+
+<section>
+
+    <a class="button"
+       href="https://www.ea.com/games/apex-legends"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        Oficiálna stránka hry
+
+    </a>
+
+</section>
+
+<!-- Pätička -->
+
+<footer>
+
+    <p>© 2026 Apex Legends × Godzilla</p>
+
+    <p>Neoficiálna fanúšikovská stránka</p>
+
+</footer>
+
+</body>
+</html>
